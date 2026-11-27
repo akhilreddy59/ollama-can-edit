@@ -39,3 +39,6 @@ If running locally from this source directory directly:
 pip install -r requirements.txt
 python3 local_dev.py
 ```
+
+## Open for contribution's
+Anyone intrested to develop can raise an issue.
